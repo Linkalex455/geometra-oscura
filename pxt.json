@@ -1,5 +1,6 @@
 {
     "name": "Geometría oscura",
+    "version": "0.0.1",
     "description": "Un juego que mezcla fantasía y geometría a lo muy pequeño.",
     "dependencies": {
         "device": "*"
